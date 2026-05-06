@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Home | Muraiben Haizimar</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal website of Muraiben Haizimar - showcasing projects, files, and professional information.">
+    
+    <!-- Internal CSS -->
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f6f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 25px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2rem;
+            margin-bottom: 8px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        nav {
+            background-color: #34495e;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        nav a {
+            color: white;
+            padding: 14px 20px;
+            text-decoration: none;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        nav a:hover,
+        nav a.active {
+            background-color: #1abc9c;
+        }
+
+        .container {
+            padding: 30px 20px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+
+        .card h2 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            font-size: 1.8rem;
+        }
+
+        /* Profile Photo Section */
+        .profile-section {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .profile-pic {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #1abc9c;
+            margin-bottom: 15px;
+        }
+
+        .upload-btn-container {
+            margin: 10px 0;
+        }
+
+        #photo-upload {
+            display: none;
+        }
+
+        .custom-upload-btn {
+            padding: 8px 15px;
+            background-color: #34495e;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 0.95rem;
+            display: inline-block;
+        }
+
+        .custom-upload-btn:hover {
+            background-color: #2c3e50;
+        }
+
+        #upload-status {
+            margin-top: 10px;
+            font-size: 0.9rem;
+            padding: 8px;
+            border-radius: 5px;
+            display: none;
+        }
+
+        .status-success {
+            background-color: #e8f5e9;
+            color: #2e7d32;
+            display: block !important;
+        }
+
+        .status-error {
+            background-color: #ffebee;
+            color: #c62828;
+            display: block !important;
+        }
+
+        .stats {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            margin: 25px 0;
+        }
+
+        .stat-box {
+            background-color: #f8f9fa;
+            padding: 15px 25px;
+            border-radius: 6px;
+            text-align: center;
+            flex: 1 1 120px;
+        }
+
+        .stat-box h3 {
+            color: #1abc9c;
+            font-size: 2rem;
+            margin-bottom: 5px;
+        }
+
+        button {
+            padding: 10px 20px;
+            border: none;
+            background-color: #1abc9c;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #16a085;
+        }
+
+        #greet-message {
+            margin-top: 15px;
+            padding: 10px;
+            border-radius: 5px;
+            background-color: #e8f5e9;
+            color: #2e7d32;
+            text-align: center;
+            display: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #2c3e50;
+            color: white;
+            margin-top: 40px;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Adjustments */
+        @media (max-width: 576px) {
+            header h1 {
+                font-size: 1.6rem;
+            }
+
+            nav a {
+                padding: 12px 15px;
+                font-size: 0.9rem;
+            }
+
+            .card h2 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <h1>My Website</h1>
+        <p>Welcome to my personal page</p>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <a href="Home2.html">Home<a>
+        <a href="My Website.html">My Website</a>
+        <a href="About.html">About</a>
+        <a href="Developer.html">Developer</a>
+<a href="Information.html">Information</a>
+    </nav>
+
+    <!-- Main Content Container -->
+    <div class="container">
+        <!-- Welcome & Profile Card -->
+        <div class="card">
+            <h2>Welcome to My Website!</h2>
+            
+            <div class="profile-section">
+                <!-- Default Profile Photo -->
+                <img id="profile-display" src="default-profile.jpg" alt="Profile Photo" class="profile-pic">
+                
+                <!-- Upload Button -->
+                <div class="upload-btn-container">
+                    <label for="photo-upload" class="custom-upload-btn">Change Profile Photo</label>
+                    <input type="file" id="photo-upload" accept="image/jpeg, image/png, image/gif">
+                </div>
+                
+                <!-- Upload Status Message -->
+                <div id="upload-status"></div>
+            </div>
+
+            <p>Hi there! I'm Muraiben Haizimar,sharing knowledge, and collaborating on innovative projects.</p>
+            
+            <div class="stats">
+                <div class="stat-box">
+          
+                </div>
+            </div>
+
+            <p style="text-align: center; margin-top: 10px;">
+                <button onclick="showGreetMessage()">Greet Me!</button>
+            </p>
+            <p id="greet-message"></p>
+        </div>
+
+            </p>
+        </div>
+    </div>
+
+    <!-- Footer Section -->
+    <footer>
+        © 2026 | Muraiben Haizimar
+    </footer>
+
+    <!-- Internal JavaScript -->
+    <script>
+        // Profile Photo Upload & Preview
+        const photoUpload = document.getElementById('photo-upload');
+        const profileDisplay = document.getElementById('profile-display');
+        const uploadStatus = document.getElementById('upload-status');
+
+        photoUpload.addEventListener('change', function(e) {
+            const file = e.target.files[0];
+            if (!file) return;
+
+            // Validate file type and size (max 2MB)
+            const allowedTypes = ['image/jpeg', 'image/png', 'image/gif'];
+            const maxSize = 2 * 1024 * 1024; // 2MB
+
+            if (!allowedTypes.includes(file.type)) {
+                showUploadStatus('Error: Only JPG, PNG, or GIF files are allowed!', 'error');
+                return;
+            }
+
+            if (file.size > maxSize) {
+                showUploadStatus('Error: File size must be less than 2MB!', 'error');
+                return;
+            }
+
+            // Preview the image
+            const reader = new FileReader();
+            reader.onload = function(event) {
+                profileDisplay.src = event.target.result;
+                showUploadStatus('Success: Profile photo updated!', 'success');
+                
+                // Optional: Save to localStorage to persist across sessions
+                localStorage.setItem('profilePhoto', event.target.result);
+            };
+            reader.readAsDataURL(file);
+        });
+
+        // Load saved profile photo on page load
+        window.onload = function() {
+            const savedPhoto = localStorage.getItem('profilePhoto');
+            if (savedPhoto) {
+                profileDisplay.src = savedPhoto;
+            }
+        };
+
+        // Show upload status message
+        function showUploadStatus(message, type) {
+            uploadStatus.textContent = message;
+            uploadStatus.className = type === 'success' ? 'status-success' : 'status-error';
+            
+            // Hide status after 4 seconds
+            setTimeout(() => {
+                uploadStatus.className = '';
+            }, 4000);
+        }
+
+        // Greet message functionality
+        function showGreetMessage() {
+            const greetMessage = document.getElementById('greet-message');
+            greetMessage.innerHTML = "Thanks for stopping by – I hope you find what you're looking for! 😊";
+            greetMessage.style.display = "block";
+            
+            setTimeout(() => {
+                greetMessage.style.display = "none";
+            }, 5000);
+        }
+    </script>
+</body>
+</html>

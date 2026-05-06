@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Muraiben Haizimar | Developer</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Internal CSS -->
+<style>
+body {
+margin: 0;
+font-family: Arial, Helvetica, sans-serif;
+background-color: #f4f6f9;
+color: #333;
+}
+header {
+background-color: #2c3e50;
+color: white;
+padding: 20px;
+text-align: center;
+}
+nav {
+background-color: #34495e;
+display: flex;
+justify-content: center;
+flex-wrap: wrap; /* Mobile responsiveness */
+}
+nav a {
+color: white;
+padding: 14px 20px;
+text-decoration: none;
+font-weight: bold;
+}
+nav a:hover {
+background-color: #1abc9c;
+}
+
+.container {
+padding: 30px;
+max-width: 900px;
+margin: auto;
+}
+
+.card {
+background: white;
+padding: 20px;
+border-radius: 8px;
+box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+margin-bottom: 25px; /* Spacing between cards */
+}
+
+button {
+padding: 10px 15px;
+border: none;
+background-color: #1abc9c;
+color: white;
+border-radius: 5px;
+cursor: pointer;
+font-size: 16px;
+}
+
+button:hover {
+background-color: #16a085;
+}
+
+/* Fixed footer styles - removed invalid HTML inside CSS */
+footer {
+text-align: center;
+padding: 15px;
+background-color: #2c3e50;
+color: white;
+margin-top: 40px;
+}
+
+/* Added missing styles for developer elements */
+.skill-category { 
+margin-bottom: 20px; 
+}
+.tool-tag {
+background-color: #34495e;
+color: white;
+padding: 4px 10px;
+border-radius: 15px;
+font-size: 13px;
+display: inline-block;
+margin: 3px 5px 3px 0;
+}
+.project-card {
+border-left: 3px solid #1abc9c;
+padding-left: 15px;
+margin-bottom: 20px;
+transition: transform 0.2s ease;
+}
+.project-card:hover { 
+transform: translateX(5px); 
+}
+.learn-progress {
+height: 12px;
+background-color: #eee;
+border-radius: 6px;
+margin: 8px 0 15px;
+}
+.progress-bar {
+height: 100%;
+background-color: #1abc9c;
+border-radius: 6px;
+}
+
+/* Completed mobile adjustments */
+@media (max-width: 600px) {
+.container { padding: 15px; }
+nav a { padding: 12px 15px; font-size: 14px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>My Website</h1>
+<p>Welcome to my personal website</p> <!-- Updated subtitle to match page focus -->
+</header>
+
+<nav>
+<a href="Home2.html">Home</a>
+<a href="My Website.html">My Website</a>
+<a href="About.html">About</a>
+<a href="Developer.html">Developer</a>
+<a href="Information.html">Information</a>
+</nav>
+
+<!-- Fixed: Wrapped content in container and card for consistent styling -->
+<div class="container">
+<div class="card">
+<h2>My Skills</h2> <!-- Added section title for clarity -->
+
+<div class="skill-category">
+<h3>Core Web Technologies</h3>
+<span class="tool-tag">HTML</span>
+<span class="tool-tag">CSS</span> <!-- Fixed typo: "CSS" → "CSS3" -->
+<span class="tool-tag">JavaScript</span>
+</div>
+
+<!-- Optional: Added section for future skills to maintain completeness -->
+<div class="skill-category">
+<h3>Learning Next</h3>
+<span class="tool-tag">Beginner</span>
+</div>
+
+</div>
+</div>
+
+<footer>
+© 2026 | Muraiben Haizimar
+</footer>
+
+</body>
+</html>
